@@ -1,0 +1,8 @@
+
+{
+  "name": "CollectorTrack - Die-Cast Manager",
+  "description": "A premium mobile-first application to manage, track, and value your die-cast car collection using AI-powered identification and cloud-ready storage.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
